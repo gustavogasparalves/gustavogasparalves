@@ -13,7 +13,7 @@ Interested in scientific computing, mathematical modeling and numerical simulati
 ## Research & Engineering
 
 - Undergraduate Research — UFSJ
-- Loads & Aeroelasticity — Trem Ki Voa Micro Aerodesign
+- Loads & Aeroelasticity — Trem Ki Voa Micro
 
 ## Research Interests
 
