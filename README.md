@@ -8,7 +8,7 @@ Federal University of São João del-Rei (UFSJ), Brazil.
 Interested in scientific computing, mathematical modeling and numerical simulation of physical and engineering systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavogaspar1/)
-[![Lattes](https://img.shields.io/badge/Curriculum_Lattes-414141?style=flat-square)](http://lattes.cnpq.br/7208376536441587)
+[![Lattes](https://img.shields.io/badge/Lattes-414141?style=flat-square)](http://lattes.cnpq.br/7208376536441587)
 
 ## Research & Engineering
 
