@@ -1,80 +1,35 @@
 
-<div align="center">
+# Gustavo Gaspar Alves
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:091321,100:173D63&height=200&section=header&text=Gustavo%20Gaspar%20Alves&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Physics%20%7C%20Engineering%20%7C%20Scientific%20Computing&descSize=15&descAlignY=55"/>
+**Physicist | Mechanical Engineering Student**
 
-**MATHEMATICAL MODELING · NUMERICAL SIMULATION · AEROSPACE**
+Federal University of São João del-Rei (UFSJ), Brazil.
 
-</div>
+Interested in scientific computing, mathematical modeling and numerical simulation of physical and engineering systems.
 
-## About me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavogaspar1/)
+[![Lattes](https://img.shields.io/badge/Curriculum_Lattes-414141?style=flat-square)](http://lattes.cnpq.br/7208376536441587)
 
-Physicist and Mechanical Engineering undergraduate at the Federal University of São João del-Rei (UFSJ), Brazil.
+## Research & Engineering
 
-My work lies at the intersection of applied mathematics, computational science and aerospace engineering, with a focus on the modeling and simulation of physical systems.
+- Undergraduate Research — UFSJ
+- Loads & Aeroelasticity — Trem Ki Voa Aerodesign
 
-## Research & Development
+## Research Interests
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Scientific Computing & Numerical Methods
+- Computational Physics & Applied Mathematics
+- Computational Mechanics
+- Flight Dynamics & Aircraft Loads
+- Aeroelasticity & Structural Dynamics
+- Nonlinear Dynamics & Fluid–Structure Interaction
 
-### Scientific Research
-**Federal University of São João del-Rei**
+## Programming Languages
 
-Undergraduate research in computational science and numerical modeling.
-
-</td>
-<td width="50%" valign="top">
-
-### Aerospace Engineering
-**Trem Ki Voa Aerodesign**
-
-Aircraft loads, flight dynamics and aeroelasticity.
-
-</td>
-</tr>
-</table>
-
-## Fields of Interest
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Computational Science**
-
-- Computational Physics
-- Applied Mathematics
-- Numerical Methods
-- Scientific Computing
-- Nonlinear Dynamical Systems
-
-</td>
-<td width="50%" valign="top">
-
-**Engineering**
-
-- Flight Dynamics
-- Aeroelasticity
-- Aircraft Loads
-- Structural Dynamics
-- Fluid–Structure Interaction
-
-</td>
-</tr>
-</table>
-
-## Programming
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=fortran,c,cpp,py,matlab&theme=dark" />
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:091321,100:173D63&height=100&section=footer"/>
-
-</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fortran/fortran-original.svg" width="42" title="Fortran"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" title="C"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="42" title="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="42" title="MATLAB"/>
+</p>
