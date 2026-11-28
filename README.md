@@ -1,34 +1,80 @@
 
-# Gustavo Gaspar Alves
+<div align="center">
 
-**Physics · Mechanical Engineering · Computational Science**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:091321,100:173D63&height=200&section=header&text=Gustavo%20Gaspar%20Alves&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Physics%20%7C%20Engineering%20%7C%20Scientific%20Computing&descSize=15&descAlignY=55"/>
 
-B.Sc. in Physics and Mechanical Engineering undergraduate at the Federal University of São João del-Rei (UFSJ), Brazil.
+**MATHEMATICAL MODELING · NUMERICAL SIMULATION · AEROSPACE**
 
-My work focuses on mathematical modeling, numerical methods and scientific computing applied to physical and engineering systems, with particular interest in aerospace engineering.
+</div>
 
-## Research & Engineering
+## About me
 
-- Undergraduate Scientific Research — UFSJ
-- Loads & Aeroelasticity — Trem Ki Voa Aerodesign
+Physicist and Mechanical Engineering undergraduate at the Federal University of São João del-Rei (UFSJ), Brazil.
 
-## Research Interests
+My work lies at the intersection of applied mathematics, computational science and aerospace engineering, with a focus on the modeling and simulation of physical systems.
+
+## Research & Development
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Scientific Research
+**Federal University of São João del-Rei**
+
+Undergraduate research in computational science and numerical modeling.
+
+</td>
+<td width="50%" valign="top">
+
+### Aerospace Engineering
+**Trem Ki Voa Aerodesign**
+
+Aircraft loads, flight dynamics and aeroelasticity.
+
+</td>
+</tr>
+</table>
+
+## Fields of Interest
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Computational Science**
 
 - Computational Physics
-- Computational Mechanics
-- Numerical Methods & Applied Mathematics
-- Flight Dynamics & Stability
-- Aeroelasticity
-- Structural Dynamics & Vibrations
-- Fluid–Structure Interaction
+- Applied Mathematics
+- Numerical Methods
+- Scientific Computing
 - Nonlinear Dynamical Systems
 
-## Programming Languages
+</td>
+<td width="50%" valign="top">
 
-![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+**Engineering**
 
+- Flight Dynamics
+- Aeroelasticity
+- Aircraft Loads
+- Structural Dynamics
+- Fluid–Structure Interaction
 
+</td>
+</tr>
+</table>
+
+## Programming
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=fortran,c,cpp,py,matlab&theme=dark" />
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:091321,100:173D63&height=100&section=footer"/>
+
+</div>
